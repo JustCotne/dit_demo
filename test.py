@@ -1,12 +1,12 @@
 print("hello world")
-print("hello world")
-input("")
-print("hello world")
-print("hello world")
-print("hello world")
-print("hello world")
-print("hello world")
-print("hello world")
+
+
+
+x=10
+
+y=20
+
+print(x+y)
 
 
 
